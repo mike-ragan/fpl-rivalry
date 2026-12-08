@@ -2,8 +2,8 @@
   "season": "2025/26",
   "source": "league",
   "points": {
-    "mike": 752,
-    "jack": 657
+    "mike": 850,
+    "jack": 769
   },
   "gameweeks": {
     "mike": [
@@ -81,9 +81,15 @@
       },
       {
         "event": 13,
-        "points": 8,
-        "totalPoints": 752,
-        "rank": 552620
+        "points": 67,
+        "totalPoints": 811,
+        "rank": 186174
+      },
+      {
+        "event": 14,
+        "points": 39,
+        "totalPoints": 850,
+        "rank": 8433607
       }
     ],
     "jack": [
@@ -161,9 +167,15 @@
       },
       {
         "event": 13,
-        "points": 0,
-        "totalPoints": 657,
-        "rank": 1467303
+        "points": 61,
+        "totalPoints": 718,
+        "rank": 545439
+      },
+      {
+        "event": 14,
+        "points": 51,
+        "totalPoints": 769,
+        "rank": 4086066
       }
     ]
   }
